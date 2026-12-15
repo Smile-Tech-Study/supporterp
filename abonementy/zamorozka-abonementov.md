@@ -114,85 +114,109 @@ title: Заморозка абонементов
 
 [html]
 
-<div style="line-height:1.6;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
 
-<h3>Указываем период и причину заморозки</h3>
+  <h3 style="font-size:18px;font-weight:600;margin:0 0 14px;">
+  Указываем период и причину заморозки
+  </h3>
 
-<p>
-В открывшейся форме заполните параметры заморозки.
-</p>
-
-<div style="background:#f5f9fd;
-            border:1px solid #dce8f7;
-            border-radius:12px;
-            padding:18px 20px;
-            margin:16px 0;">
-
-  <p style="margin:0 0 14px;">
-  📅 <strong>Дата начала заморозки</strong>
-  </p>
-  <p style="margin:0 0 18px;">
-  Укажите день, с которого абонемент необходимо
-  приостановить. Если оставить поле пустым,
-  заморозка начнётся с текущего дня.
+  <p>
+  В открывшейся форме заполните параметры заморозки.
   </p>
 
-  <hr style="border:0;border-top:1px solid #dce8f7;
-             margin:14px 0;">
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
 
-  <p style="margin:0 0 14px;">
-  📅 <strong>Дата окончания заморозки</strong>
-  </p>
-  <p style="margin:0 0 18px;">
-  Укажите последний день заморозки.
-  Эта дата включается в период заморозки.
-  Если оставить поле пустым, абонемент
-  будет заморожен на неопределённый срок.
-  </p>
-
-  <hr style="border:0;border-top:1px solid #dce8f7;
-             margin:14px 0;">
-
-  <p style="margin:0 0 14px;">
-  📝 <strong>Причина</strong>
-  </p>
-  <p style="margin:0 0 18px;">
-  При необходимости укажите, почему ученик
-  временно не посещает занятия.
-  </p>
-
-  <hr style="border:0;border-top:1px solid #dce8f7;
-             margin:14px 0;">
-
-  <p style="margin:0 0 14px;">
-  ✅ <strong>Уважительная причина</strong>
-  </p>
-  <p style="margin:0;">
-  Установите галочку, если после завершения
-  заморозки абонемент должен быть автоматически
-  продлён с учётом настроек школы.
-  </p>
-
-  </div>
-
-  <div style="background:#fff9eb;
-              border-left:4px solid #e9ae43;
-              border-radius:8px;
-              padding:14px 16px;
-              margin:16px 0;">
+    <p style="margin:0 0 8px;">
+      📅 <strong>Дата начала заморозки</strong>
+    </p>
 
     <p style="margin:0;">
-      💡 <strong>Важно:</strong>
-      автоматическое продление по уважительной причине
-      не работает для месячных абонементов.
-      Для остальных подходящих абонементов длительность
-      продления зависит от коэффициента,
+      Укажите день, с которого абонемент необходимо
+      приостановить. Если оставить поле пустым,
+      заморозка начнётся с текущего дня.
+    </p>
+
+    <hr style="border:0;border-top:1px solid #DCE8F7;margin:16px 0;">
+
+    <p style="margin:0 0 8px;">
+      📅 <strong>Дата окончания заморозки</strong>
+    </p>
+
+    <p style="margin:0;">
+      Укажите последний день заморозки.
+      Эта дата включается в период заморозки.
+      Если оставить поле пустым, абонемент
+      будет заморожен на неопределённый срок.
+    </p>
+
+    <hr style="border:0;border-top:1px solid #DCE8F7;margin:16px 0;">
+
+    <p style="margin:0 0 8px;">
+      📝 <strong>Причина</strong>
+    </p>
+
+    <p style="margin:0;">
+      При необходимости укажите, почему ученик
+      временно не посещает занятия.
+    </p>
+
+    <hr style="border:0;border-top:1px solid #DCE8F7;margin:16px 0;">
+
+    <p style="margin:0 0 8px;">
+      ✅ <strong>Уважительная причина</strong>
+    </p>
+
+    <p style="margin:0;">
+      Установите галочку, если заморозка оформляется
+      по уважительной причине. После завершения
+      заморозки абонемент будет автоматически
+      продлён, если его тип предусматривает продление.
+      Длительность продления зависит от коэффициента,
       установленного в настройках школы.
     </p>
 
   </div>
 
-  <p>
+  <div style="background:#FFF8E8;
+              border-left:4px solid #E5A329;
+              border-radius:8px;
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      💡 <strong>Важно: месячные абонементы</strong>
+    </p>
+
+    <p style="margin:0 0 10px;">
+      Месячные абонементы оформляются на календарный
+      месяц и не предусматривают автоматического
+      продления при заморозке.
+    </p>
+
+    <p style="margin:0 0 10px;">
+      При необходимости ученику можно вручную
+      предоставить компенсационный абонемент.
+    </p>
+
+    <a href="https://education-erp.com/supporterp/abonementy/kompensaciya-abonementov"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="color:#2878B8;font-weight:600;text-decoration:none;">
+      Подробнее о компенсации абонементов →
+    </a>
+
+  </div>
+
+  <p style="margin:16px 0 0;">
   После заполнения формы нажмите
   <strong>«Сохранить»</strong>.
   </p>
@@ -205,111 +229,266 @@ title: Заморозка абонементов
 
 [html]
 
-<div style="line-height:1.6;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
 
-<h2>Что происходит после заморозки?</h2>
+  <h2 style="font-size:22px;font-weight:600;margin:0 0 14px;">
+  Что происходит после заморозки?
+  </h2>
 
-<p>
-После сохранения заморозки изменения сразу
-отображаются на странице ученика в блоке
-<strong>«Абонементы»</strong>.
-</p>
-
-<div style="background:#f1f7ff;
-            border:1px solid #d8e7fa;
-            border-radius:12px;
-            padding:18px 20px;
-            margin:18px 0;">
-
-  <p style="margin:0 0 14px;">
-  <strong>❄️ Как понять, что абонемент заморожен?</strong>
+  <p>
+  После сохранения заморозки информация об абонементе
+  обновляется на странице ученика и на странице
+  учебной группы.
   </p>
 
-  <p style="margin:0 0 12px;">
-  🔵 Абонемент выделяется
-  <strong>голубым цветом</strong>.
-  </p>
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
 
-  <p style="margin:0 0 12px;">
-  🏷️ Под типом абонемента появляется отметка
-  <strong>«Заморожен»</strong>.
-  </p>
+    <p style="margin:0 0 12px;">
+      👤 <strong>На странице ученика</strong>
+    </p>
 
-  <p style="margin:0;">
-  📢 Над списком абонементов отображается
-  уведомление с информацией о заморозке.
-  </p>
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:8px;">
+        Абонемент выделяется голубым цветом.
+      </li>
+      <li style="margin-bottom:8px;">
+        Под типом абонемента появляется отметка
+        «Заморожен».
+      </li>
+      <li>
+        Над списком абонементов отображается
+        информация о заморозке.
+      </li>
+    </ul>
+
+    <hr style="border:0;border-top:1px solid #DCE8F7;margin:18px 0;">
+
+    <p style="margin:0 0 12px;">
+      👥 <strong>На странице учебной группы</strong>
+    </p>
+
+    <p style="margin:0 0 10px;">
+      Информация о заморозке отображается
+      во вкладке «Посещение учеников».
+    </p>
+
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:8px;">
+        Ячейки занятий, попадающих на период
+        заморозки, выделяются серым цветом.
+      </li>
+      <li>
+        При попытке отметить посещение по
+        замороженному абонементу система
+        отображает сообщение об ошибке.
+      </li>
+    </ul>
 
   </div>
 
-  <p>
-  На время заморозки абонемент становится
-  <strong>неактивным</strong>.
-  </p>
-
-  <div style="background:#fff9eb;
-              border-left:4px solid #e9ae43;
+  <div style="background:#FFF8E8;
+              border-left:4px solid #E5A329;
               border-radius:8px;
               padding:14px 16px;
-              margin:16px 0;">
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      💡 <strong>Обратите внимание</strong>
+    </p>
 
     <p style="margin:0;">
-      💡 <strong>Обратите внимание:</strong>
-      пока абонементы ученика заморожены,
+      Если все абонементы ученика заморожены,
       ему не отправляются SMS-напоминания
       о предстоящих занятиях.
     </p>
 
   </div>
 
-  <p>
-  Если при оформлении была отмечена
-  <strong>«Уважительная причина»</strong>,
-  после завершения заморозки подходящий абонемент
-  будет автоматически продлён с учётом
-  коэффициента, установленного в настройках школы.
-  </p>
-
-  <p>
-  Для месячных абонементов автоматическое
-  продление не предусмотрено.
+  <p style="margin:16px 0 0;">
+  На период заморозки действие выбранного
+  абонемента приостанавливается.
   </p>
 
 </div>
 
 [/html]
 
-![](./zamorozka-abonementov.webp){width=1591px height=426px}
+![](./zamorozka-abonementov.webp){width=1591px height=426px scale=780px}
 
 [html]
 
-<div style="line-height:1.6;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
 
-<h2>История заморозок: просмотр и редактирование</h2>
+  <h2 style="font-size:22px;font-weight:600;margin:0 0 14px;">
+  Как разморозить абонемент одного ученика?
+  </h2>
 
-<p>
-Все заморозки сохраняются на странице ученика
-в блоке <strong>«История замораживания абонементов»</strong>.
-</p>
-
-<div style="background:#f1f7ff;
-            border:1px solid #d8e7fa;
-            border-radius:12px;
-            padding:16px 20px;
-            margin:16px 0;">
-
-  <p style="margin:0 0 10px;">
-  📋 Здесь можно посмотреть
-  <strong>период и продолжительность заморозки,
-  её причину, статус и отметку о продлении абонемента</strong>.
+  <p>
+  Если ученик возвращается к занятиям раньше
+  запланированного срока, абонемент можно
+  разморозить досрочно.
   </p>
 
-  <p style="margin:0;">
-  Чтобы увидеть все записи, нажмите
-  <strong>«Подробнее»</strong>.
+  <p>
+  Если при оформлении заморозки была указана
+  дата окончания, абонемент автоматически
+  разморозится на следующий день после завершения
+  установленного периода.
   </p>
+
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 14px;">
+      <strong>Шаг 1.</strong>
+      Откройте страницу нужного ученика.
+    </p>
+
+    <p style="margin:0 0 14px;">
+      <strong>Шаг 2.</strong>
+      В блоке «Абонементы» найдите абонемент
+      с отметкой «Заморожен».
+    </p>
+
+    <p style="margin:0;">
+      <strong>Шаг 3.</strong>
+      В правой части строки абонемента нажмите
+      на значок «Разморозить абонемент».
+    </p>
 
   </div>
+
+</div>
+
+[/html]
+
+![](./zamorozka-abonementov-19.webp){width=2367px height=775px}
+
+[html]
+
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
+
+  <p>
+  После успешного выполнения операции
+  в верхней части страницы ученика появится
+  уведомление «Абонементы разморожены».
+  </p>
+
+  <div style="background:#EDF7F0;
+              border-left:4px solid #4C9566;
+              border-radius:8px;
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      ✅ <strong>Результат</strong>
+    </p>
+
+    <p style="margin:0;">
+      Заморозка завершена. Ученик может продолжить
+      посещать занятия в соответствии с условиями
+      и сроком действия абонемента.
+    </p>
+
+  </div>
+
+  <div style="background:#FFF8E8;
+              border-left:4px solid #E5A329;
+              border-radius:8px;
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      💡 <strong>Важно</strong>
+    </p>
+
+    <p style="margin:0;">
+      Если при оформлении заморозки дата окончания
+      не была указана, завершить заморозку
+      необходимо вручную.
+    </p>
+
+  </div>
+
+</div>
+
+[/html]
+
+![](./zamorozka-abonementov-20.webp){width=2378px height=177px}
+
+[html]
+
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
+
+  <h2 style="font-size:22px;font-weight:600;margin:0 0 14px;">
+  История заморозок: просмотр и редактирование
+  </h2>
+
+  <p>
+  Информация обо всех заморозках сохраняется
+  на странице ученика в блоке
+  «История замораживания абонементов».
+  </p>
+
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 12px;">
+      📋 <strong>Какая информация доступна?</strong>
+    </p>
+
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:8px;">
+        Период заморозки.
+      </li>
+      <li style="margin-bottom:8px;">
+        Продолжительность заморозки.
+      </li>
+      <li style="margin-bottom:8px;">
+        Причина заморозки.
+      </li>
+      <li style="margin-bottom:8px;">
+        Статус заморозки.
+      </li>
+      <li>
+        Информация о продлении абонемента.
+      </li>
+    </ul>
+
+  </div>
+
+  <p>
+  Чтобы открыть полную историю заморозок,
+  нажмите <strong>«Подробнее»</strong>.
+  </p>
 
 </div>
 
@@ -319,41 +498,77 @@ title: Заморозка абонементов
 
 [html]
 
-<div style="line-height:1.6;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
 
-<p>
-На странице <strong>«История замораживания ученика»</strong>
-отображаются действующие и истёкшие заморозки.
-</p>
+  <h3 style="font-size:18px;font-weight:600;margin:0 0 14px;">
+    Как изменить или удалить заморозку?
+  </h3>
 
-<div style="background:#f5f9fd;
-            border:1px solid #dce8f7;
-            border-radius:12px;
-            padding:16px 20px;
-            margin:16px 0;">
-
-  <p style="margin:0 0 12px;">
-  ✏️ <strong>Нужно изменить заморозку?</strong>
+  <p>
+    На странице «История замораживания ученика»
+    отображаются действующие и завершённые заморозки.
   </p>
 
-  <p style="margin:0;">
-  Найдите активную запись и нажмите
-  значок <strong>карандаша</strong> для редактирования
-  или <strong>корзины</strong> для удаления.
+  <p>
+    При необходимости параметры действующей
+    заморозки можно изменить, а ошибочно созданную
+    заморозку — удалить.
   </p>
+
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      ✏️ <strong>Редактирование заморозки</strong>
+    </p>
+
+    <p style="margin:0;">
+      Найдите нужную действующую заморозку,
+      нажмите на значок карандаша, внесите
+      необходимые изменения и сохраните их.
+    </p>
+
+    <hr style="border:0;border-top:1px solid #DCE8F7;margin:16px 0;">
+
+    <p style="margin:0 0 8px;">
+      🗑️ <strong>Удаление заморозки</strong>
+    </p>
+
+    <p style="margin:0;">
+      Если заморозка была создана ошибочно,
+      нажмите на значок корзины в строке
+      соответствующей записи.
+    </p>
 
   </div>
 
-  <div style="background:#fff9eb;
-              border-left:4px solid #e9ae43;
+  <div style="background:#FFF8E8;
+              border-left:4px solid #E5A329;
               border-radius:8px;
-              padding:13px 16px;
-              margin:16px 0;">
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      💡 <strong>Важно</strong>
+    </p>
+
+    <p style="margin:0 0 10px;">
+      Завершённые заморозки нельзя самостоятельно
+      отредактировать или удалить.
+    </p>
 
     <p style="margin:0;">
-      💡 <strong>Важно:</strong>
-      завершённые заморозки самостоятельно
-      изменить или удалить нельзя.
+      Если необходимо скорректировать данные
+      завершённой заморозки, обратитесь
+      в техническую поддержку Education ERP.
     </p>
 
   </div>
@@ -366,49 +581,78 @@ title: Заморозка абонементов
 
 [html]
 
-<div style="line-height:1.6;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
 
-<h2>Как заморозить абонементы всей группы?</h2>
+  <h2 style="font-size:22px;font-weight:600;margin:0 0 14px;">
+    Как заморозить абонементы всей группы?
+  </h2>
 
-<p>
-Если занятия временно приостанавливаются
-для всей группы, необязательно замораживать
-каждый абонемент отдельно.
-В Education ERP для этого предусмотрена
-<strong>массовая заморозка</strong>.
-</p>
-
-<div style="background:#f5f9fd;
-            border:1px solid #dce8f7;
-            border-radius:12px;
-            padding:18px 20px;
-            margin:18px 0;">
-
-  <p style="margin:0 0 14px;">
-  <strong>Шаг 1.</strong>
-  Откройте страницу группы, для которой
-  необходимо приостановить занятия.
+  <p>
+    Если занятия временно приостанавливаются для всей
+    учебной группы, необязательно замораживать каждый
+    абонемент отдельно. Для этого в Education ERP
+    предусмотрена массовая заморозка.
   </p>
 
-  <p style="margin:0 0 14px;">
-  <strong>Шаг 2.</strong>
-  Перейдите во вкладку
-  <strong>«Информация»</strong>.
-  </p>
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
 
-  <p style="margin:0;">
-  <strong>Шаг 3.</strong>
-  Найдите блок
-  <strong>«Массовая заморозка»</strong>
-  и нажмите
-  <strong>«Заморозить все абонементы»</strong>.
-  </p>
+    <p style="margin:0 0 10px;">
+      📅 <strong>Когда пригодится массовая заморозка?</strong>
+    </p>
+
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:8px;">
+        На время праздничных дней и каникул.
+      </li>
+      <li style="margin-bottom:8px;">
+        На период ремонта помещения.
+      </li>
+      <li>
+        При временной приостановке занятий группы
+        по другим причинам.
+      </li>
+    </ul>
+
+  </div>
+
+  <div style="background:#F5F9FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 14px;">
+      <strong>Шаг 1.</strong>
+      Откройте страницу учебной группы, абонементы
+      которой необходимо заморозить.
+    </p>
+
+    <p style="margin:0 0 14px;">
+      <strong>Шаг 2.</strong>
+      Перейдите во вкладку «Информация».
+    </p>
+
+    <p style="margin:0;">
+      <strong>Шаг 3.</strong>
+      Найдите блок «Массовая заморозка» и нажмите
+      «Заморозить все абонементы».
+    </p>
 
   </div>
 
   <p>
-  Откроется форма, в которой можно установить
-  общий период заморозки для абонементов группы.
+    Откроется форма, в которой можно установить
+    общий период и причину заморозки для абонементов
+    учеников выбранной группы.
   </p>
 
 </div>
@@ -419,91 +663,118 @@ title: Заморозка абонементов
 
 [html]
 
-<div style="line-height:1.6;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
 
-<h3>Указываем параметры массовой заморозки</h3>
+  <h3 style="font-size:18px;font-weight:600;margin:0 0 14px;">
+    Указываем параметры массовой заморозки
+  </h3>
 
-<p>
-В форме
-<strong>«Заморозить все абонементы в группе»</strong>
-заполните необходимые поля.
-</p>
-
-<div style="background:#f1f7ff;
-            border:1px solid #d8e7fa;
-            border-radius:12px;
-            padding:18px 20px;
-            margin:18px 0;">
-
-  <p style="margin:0 0 12px;">
-  📅 <strong>Дата начала заморозки</strong>
-  </p>
-  <p style="margin:0 0 16px;">
-  Укажите дату, с которой абонементы группы
-  должны быть заморожены.
-  Если оставить поле пустым, заморозка
-  начнётся с текущего дня.
+  <p>
+    В форме <strong>«Заморозить все абонементы в группе»</strong>
+    заполните необходимые поля.
   </p>
 
-  <hr style="border:0;border-top:1px solid #dce8f7;
-             margin:14px 0;">
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
 
-  <p style="margin:0 0 12px;">
-  📅 <strong>Дата окончания заморозки</strong>
-  </p>
-  <p style="margin:0 0 16px;">
-  Укажите дату завершения заморозки.
-  Если поле оставить пустым, абонементы
-  будут заморожены на неопределённый срок.
-  </p>
-
-  <hr style="border:0;border-top:1px solid #dce8f7;
-             margin:14px 0;">
-
-  <p style="margin:0 0 12px;">
-  📝 <strong>Причина</strong>
-  </p>
-  <p style="margin:0 0 16px;">
-  При необходимости укажите причину
-  приостановки занятий, например
-  новогодние каникулы.
-  </p>
-
-  <hr style="border:0;border-top:1px solid #dce8f7;
-             margin:14px 0;">
-
-  <p style="margin:0 0 12px;">
-  ✅ <strong>Уважительная причина</strong>
-  </p>
-  <p style="margin:0;">
-  Установите галочку, если необходимо,
-  чтобы после завершения заморозки
-  абонементы автоматически продлевались
-  с учётом настроек школы.
-  </p>
-
-  </div>
-
-  <div style="background:#fff9eb;
-              border-left:4px solid #e9ae43;
-              border-radius:8px;
-              padding:14px 16px;
-              margin:16px 0;">
+    <p style="margin:0 0 8px;">
+      📅 <strong>Дата начала заморозки</strong>
+    </p>
 
     <p style="margin:0;">
-      💡 <strong>Важно:</strong>
-      при заморозке по уважительной причине
-      продление происходит после завершения
-      заморозки, а не в момент её создания.
-      Для месячных абонементов эта возможность
-      не действует.
+      Укажите дату, с которой абонементы группы
+      должны быть заморожены. Если оставить поле
+      пустым, заморозка начнётся с текущего дня.
+    </p>
+
+    <hr style="border:0;border-top:1px solid #DCE8F7;margin:16px 0;">
+
+    <p style="margin:0 0 8px;">
+      📅 <strong>Дата окончания заморозки</strong>
+    </p>
+
+    <p style="margin:0;">
+      Укажите последний день заморозки.
+      Эта дата включается в период заморозки.
+      Если оставить поле пустым, абонементы
+      будут заморожены на неопределённый срок.
+    </p>
+
+    <hr style="border:0;border-top:1px solid #DCE8F7;margin:16px 0;">
+
+    <p style="margin:0 0 8px;">
+      📝 <strong>Причина</strong>
+    </p>
+
+    <p style="margin:0;">
+      При необходимости укажите причину
+      приостановки занятий группы.
+      Например, новогодние каникулы.
+    </p>
+
+    <hr style="border:0;border-top:1px solid #DCE8F7;margin:16px 0;">
+
+    <p style="margin:0 0 8px;">
+      ✅ <strong>Уважительная причина</strong>
+    </p>
+
+    <p style="margin:0;">
+      Установите галочку, если заморозка оформляется
+      по уважительной причине. После её завершения
+      абонементы, для которых предусмотрено
+      продление, будут автоматически продлены
+      с учётом коэффициента, установленного
+      в настройках школы.
     </p>
 
   </div>
 
-  <p>
-  Проверьте введённые данные и нажмите
-  <strong>«Сохранить»</strong>.
+  <div style="background:#FFF8E8;
+              border-left:4px solid #E5A329;
+              border-radius:8px;
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      💡 <strong>Важно</strong>
+    </p>
+
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:8px;">
+        Продление абонементов происходит после
+        завершения заморозки, а не в момент
+        её оформления.
+      </li>
+      <li>
+        Для месячных абонементов автоматическое
+        продление не предусмотрено.
+        При необходимости ученикам можно
+        предоставить компенсационные абонементы.
+      </li>
+    </ul>
+
+    <p style="margin:12px 0 0;">
+      <a href="https://education-erp.com/supporterp/abonementy/kompensaciya-abonementov"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="color:#2878B8;font-weight:600;text-decoration:none;">
+        Подробнее о компенсации абонементов →
+      </a>
+    </p>
+
+  </div>
+
+  <p style="margin:16px 0 0;">
+    Проверьте введённые данные и нажмите
+    <strong>«Сохранить»</strong>.
   </p>
 
 </div>
@@ -514,180 +785,274 @@ title: Заморозка абонементов
 
 [html]
 
-<div style="line-height:1.6;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
 
-<h2>Проверяем результат массовой заморозки</h2>
-
-<p>
-После сохранения массовой заморозки на странице группы
-появится блок
-<strong>«Результаты заморозки абонементов учеников»</strong>.
-</p>
-
-<div style="background:#f1f7ff;
-            border:1px solid #d8e7fa;
-            border-radius:12px;
-            padding:16px 20px;
-            margin:16px 0;">
-
-  <p style="margin:0 0 12px;">
-  🔍 <strong>Что нужно проверить?</strong>
-  </p>
-
-  <p style="margin:0 0 10px;">
-  🔹 Для каких учеников успешно выполнена заморозка.
-  </p>
-
-  <p style="margin:0 0 10px;">
-  🔹 Есть ли абонементы, которые не удалось заморозить.
-  </p>
-
-  <p style="margin:0;">
-  🔹 Какие причины указаны для неуспешных операций.
-  </p>
-
-  </div>
-
-  <div style="background:#fff9eb;
-              border-left:4px solid #e9ae43;
-              border-radius:8px;
-              padding:13px 16px;
-              margin:16px 0;">
-
-    <p style="margin:0;">
-      💡 <strong>Если заморозка не выполнена:</strong>
-      проверьте сообщение системы. Например, причиной
-      может быть уже отмеченное посещение в выбранный
-      период. После исправления данных повторите
-      сохранение заморозки.
-    </p>
-
-  </div>
-
-</div>
-
-[/html]
-
-[html]
-
-<div style="line-height:1.6;">
-
-<h2>Как разморозить абонементы группы?</h2>
-
-<p>
-Если дата окончания заморозки указана,
-абонементы автоматически размораживаются
-на следующий день после завершения
-установленного периода.
-</p>
-
-<p>
-Если занятия возобновляются раньше,
-можно выполнить массовую разморозку вручную.
-</p>
-
-<div style="background:#f5f9fd;
-            border:1px solid #dce8f7;
-            border-radius:12px;
-            padding:16px 20px;
-            margin:16px 0;">
-
-  <p style="margin:0 0 12px;">
-  <strong>Шаг 1.</strong>
-  Откройте страницу нужной группы.
-  </p>
-
-  <p style="margin:0 0 12px;">
-  <strong>Шаг 2.</strong>
-  Перейдите во вкладку
-  <strong>«Информация»</strong>.
-  </p>
-
-  <p style="margin:0;">
-  <strong>Шаг 3.</strong>
-  В блоке «Массовая заморозка» нажмите
-  <strong>«Разморозить все абонементы»</strong>.
-  </p>
-
-  </div>
-
-  <div style="background:#f1f7ff;
-              border-left:4px solid #3279d0;
-              border-radius:8px;
-              padding:13px 16px;
-              margin:16px 0;">
-
-    <p style="margin:0;">
-      ✅ <strong>После разморозки</strong>
-      действие абонементов возобновляется.
-      Проверить результат можно на страницах
-      учеников в блоке «Абонементы».
-    </p>
-
-  </div>
-
-</div>
-
-[/html]
-
-[html]
-
-
-<div style="line-height:1.6;">
-
-  <h2>Где настроить коэффициент продления?</h2>
+  <h2 style="font-size:22px;font-weight:600;margin:0 0 14px;">
+  Проверяем результат массовой заморозки
+  </h2>
 
   <p>
-    Коэффициент устанавливается в настройках школы
-    и применяется при продлении абонементов,
-    а также при предоставлении компенсаций.
+  После нажатия кнопки «Сохранить» в нижней части
+  страницы массовой заморозки появится блок
+  «Результаты заморозки абонементов учеников».
   </p>
 
-  <div style="background:#f5f9fd;
-              border:1px solid #dce8f7;
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
               border-radius:12px;
-              padding:16px 20px;
-              margin:16px 0;">
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
 
     <p style="margin:0 0 12px;">
-      <strong>Шаг 1.</strong>
-      Откройте страницу школы и перейдите
-      во вкладку <strong>«Сотрудники»</strong>.
+      🔍 <strong>Что нужно проверить?</strong>
     </p>
 
-    <p style="margin:0 0 12px;">
+    <ul style="margin:0;padding-left:22px;">
+      <li style="margin-bottom:8px;">
+        Для каких учеников успешно выполнена
+        заморозка абонементов.
+      </li>
+      <li style="margin-bottom:8px;">
+        Есть ли абонементы, которые не удалось
+        заморозить.
+      </li>
+      <li>
+        Какие причины указаны для неуспешных операций.
+      </li>
+    </ul>
+
+  </div>
+
+  <div style="background:#FFF8E8;
+              border-left:4px solid #E5A329;
+              border-radius:8px;
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      💡 <strong>Если заморозка не выполнена</strong>
+    </p>
+
+    <p style="margin:0 0 10px;">
+      Проверьте сообщение системы. Например,
+      причиной может быть уже установленная
+      отметка о посещении занятия, которое
+      попадает на период заморозки.
+    </p>
+
+    <p style="margin:0;">
+      Если отметка была выставлена ошибочно,
+      исправьте её на странице учебной группы
+      и повторите сохранение заморозки.
+    </p>
+
+  </div>
+
+</div>
+
+[/html]
+
+[html]
+
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
+
+  <h2 style="font-size:22px;font-weight:600;margin:0 0 14px;">
+    Как разморозить абонементы группы?
+  </h2>
+
+  <p>
+    Если при оформлении массовой заморозки была
+    указана дата окончания, абонементы автоматически
+    разморозятся на следующий день после завершения
+    установленного периода.
+  </p>
+
+  <p>
+    Если занятия возобновляются раньше запланированного
+    срока, можно выполнить массовую разморозку вручную.
+  </p>
+
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 14px;">
+      <strong>Шаг 1.</strong>
+      Откройте страницу нужной учебной группы.
+    </p>
+
+    <p style="margin:0 0 14px;">
+      <strong>Шаг 2.</strong>
+      Перейдите во вкладку «Информация».
+    </p>
+
+    <p style="margin:0;">
+      <strong>Шаг 3.</strong>
+      В блоке «Массовая заморозка» нажмите
+      «Разморозить все абонементы».
+    </p>
+
+  </div>
+
+  <div style="background:#EDF7F0;
+              border-left:4px solid #4C9566;
+              border-radius:8px;
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      ✅ <strong>Результат</strong>
+    </p>
+
+    <p style="margin:0;">
+      После завершения разморозки ученики могут
+      продолжить посещать занятия в соответствии
+      с условиями и сроками действия своих абонементов.
+      Проверить результат можно на страницах учеников
+      в блоке «Абонементы».
+    </p>
+
+  </div>
+
+  <div style="background:#FFF8E8;
+              border-left:4px solid #E5A329;
+              border-radius:8px;
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      💡 <strong>Важно</strong>
+    </p>
+
+    <p style="margin:0;">
+      Если при оформлении массовой заморозки
+      дата окончания не была указана,
+      завершить заморозку необходимо вручную.
+    </p>
+
+  </div>
+
+</div>
+
+[/html]
+
+[html]
+
+<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+            font-size:16px;
+            line-height:1.6;
+            color:#263449;">
+
+  <h2 style="font-size:22px;font-weight:600;margin:0 0 14px;">
+    Где настроить коэффициент продления?
+  </h2>
+
+  <p>
+    Коэффициент продления абонементов и предоставления
+    компенсаций устанавливается в настройках школы.
+    Он учитывается при определении продолжительности
+    продления абонемента после заморозки
+    по уважительной причине.
+  </p>
+
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:18px 20px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 14px;">
+      <strong>Шаг 1.</strong>
+      Откройте страницу нужной школы и перейдите
+      во вкладку «Сотрудники».
+    </p>
+
+    <p style="margin:0 0 14px;">
       <strong>Шаг 2.</strong>
       В блоке «Информация» нажмите
-      <strong>«Редактировать»</strong>.
+      «Редактировать».
     </p>
 
-    <p style="margin:0 0 12px;">
+    <p style="margin:0 0 14px;">
       <strong>Шаг 3.</strong>
-      Найдите поле
-      <strong>«Коэффициент продления абонементов
-      и предоставления компенсаций»</strong>.
+      Найдите поле «Коэффициент продления
+      абонементов и предоставления компенсаций».
+    </p>
+
+    <p style="margin:0 0 14px;">
+      <strong>Шаг 4.</strong>
+      Укажите необходимое значение коэффициента
+      и дату начала его действия.
     </p>
 
     <p style="margin:0;">
-      <strong>Шаг 4.</strong>
-      Укажите необходимое значение,
-      заполните дату начала действия коэффициента
-      и нажмите <strong>«Сохранить»</strong>.
+      <strong>Шаг 5.</strong>
+      Нажмите «Сохранить».
     </p>
 
   </div>
 
-  <p>
-    Этот коэффициент также используется при расчёте
-    компенсаций за пропущенные занятия.
-    Подробнее об этом рассказано в статье
-    <a href="https://education-erp.com/supporterp/abonementy/kompensaciya-abonementov">
-      «Компенсация абонементов»
-    </a>.
-  </p>
+  <div style="background:#FFF8E8;
+              border-left:4px solid #E5A329;
+              border-radius:8px;
+              padding:14px 16px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      💡 <strong>Обратите внимание</strong>
+    </p>
+
+    <p style="margin:0;">
+      Коэффициент учитывается только при продлении
+      абонементов, для которых предусмотрена
+      такая возможность. Месячные абонементы
+      автоматически не продлеваются.
+    </p>
+
+  </div>
+
+  <div style="background:#F1F7FD;
+              border:1px solid #DCE8F7;
+              border-radius:12px;
+              padding:16px 20px;
+              margin:16px 0;
+              font-size:15px;">
+
+    <p style="margin:0 0 8px;">
+      <strong>Связанная инструкция</strong>
+    </p>
+
+    <p style="margin:0 0 10px;">
+      Этот коэффициент также используется
+      при предоставлении компенсаций
+      за пропущенные занятия.
+    </p>
+
+    <a href="https://education-erp.com/supporterp/abonementy/kompensaciya-abonementov"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="color:#2878B8;font-weight:600;text-decoration:none;">
+      Компенсация абонементов →
+    </a>
+
+  </div>
 
 </div>
-
 
 [/html]
 
